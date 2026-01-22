@@ -1,0 +1,128 @@
+/* -- VARIABLES --  */
+:root {
+  /* Farge variabler */
+  --primaryColor: #fcc388ff; /* Peach */
+  --secondaryColor: #ffc5c9ff; /* Tea rose red*/
+  --accentColor: #ffffd1ff; /* Cream */
+  --accentColorTwo: #fee5d0ff; /* Champagne pink*/
+  --accentColorThree: #fff6edff; /* Seashell */
+
+  /* Størrelse variabler */
+  --smallSpace: 8px;
+  --mediumSpace: 16px;
+  --largeSpace: 24px;
+  --fullScreen: 100svh;
+
+  /* Skrift variabler */
+  --fontFamily: 'Roboto';
+  --fontSize: 18px;
+}
+
+/* -- GLOBAL -- */
+* {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+.button {
+  width: 75px;
+  height: 25px;
+  border: none;
+  border-radius: 10px;
+  transition: 1s;
+}
+
+.hidden {
+  display: none;
+}
+
+/* -- HEADER -- */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 3px solid rgb(209, 179, 179);
+  position: sticky;
+  top: 0;
+  background-color: rgb(235, 201, 201);
+  color: rgb(228, 207, 228);
+}
+
+.logo {
+  height: 32px;
+  width: 32px;
+  background-color: white;
+}
+
+/* NAV */
+.navList {
+  display: flex;
+  gap: 16px;
+  list-style-type: none;
+  padding-inline-start: 0;
+  background-color: aliceblue;
+  color: rgb(180, 180, 160);
+}
+
+/* -- MAIN -- */
+main {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: cornsilk;
+  color: rgb(188, 202, 202);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  height: 300px;
+  width: 300px;
+
+  border: 1px solid gray;
+  box-shadow: 1px 1px 10px 1px gray;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background-color: rgb(205, 191, 219);
+  color: rgb(15, 15, 14);
+}
+
+/* -- FOOTER -- */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid rgb(215, 198, 198);
+  padding: 16px;
+  background-color: rgb(226, 233, 239);
+  color: rgb(202, 223, 223);
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: rgb(213, 229, 230);
+  background-color: rgb(222, 210, 196);
+}
+
+/* -- MEDIA -- */
+@media (max-width: 769px) {
+}
